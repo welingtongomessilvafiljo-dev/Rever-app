@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Rever",
+    "slug": "rever-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.rever.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#123D32"
+      }
+    },
+    "plugins": [
+      "expo-status-bar",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a26b44df-e790-46a4-85aa-ce540cda2907"
+      }
+    }
+  }
+}
